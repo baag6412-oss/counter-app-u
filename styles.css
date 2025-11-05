@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Momo+Trust+Display&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: white;
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+#Counter {
+    color: rgb(143, 117, 168);
+    font-size: xx-large;
+}
+
+.container {
+    padding: 30px 40px;
+    text-align: center;
+    border: 30px;
+    border-radius: 10px;
+    box-shadow: 4px 8px 20px rgb(0, 0, 0);
+}
+h1 {
+    font-size: 30px;
+    color: rgb(255, 0, 0);
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+button {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: 0.2s;
+    color: rgb(0, 0, 0);
+}
+button:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+}
